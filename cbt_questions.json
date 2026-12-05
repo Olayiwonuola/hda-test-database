@@ -346,34 +346,6 @@
       "createdAt": "2026-11-16T21:51:01.351Z"
     },
     {
-      "id": "cbt_1794865861351_2_emnbvr",
-      "originalJambId": 5585,
-      "subject": "Government",
-      "year": 2024,
-      "question": "Nigerian Ports Authority is an example of",
-      "options": {
-        "A": "Civil Service",
-        "B": "Maritime Corporation",
-        "C": "Public Corporation",
-        "D": "Public Service"
-      },
-      "option_a": "Civil Service",
-      "option_b": "Maritime Corporation",
-      "option_c": "Public Corporation",
-      "option_d": "Public Service",
-      "correctOption": "C",
-      "correct_option": "C",
-      "answer": "C",
-      "correctAnswer": "C",
-      "instruction": "",
-      "passage": null,
-      "diagramUrl": "",
-      "image": null,
-      "explanation": "No detailed explanation provided.",
-      "isLive": true,
-      "createdAt": "2026-11-16T21:51:01.351Z"
-    },
-    {
       "id": "cbt_1794865861351_3_ss4vis",
       "originalJambId": 5588,
       "subject": "Government",
