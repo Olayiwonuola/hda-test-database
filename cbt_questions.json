@@ -1,6 +1,6 @@
 {
   "config": {
-    "durationMinutes": 180,
+    "durationMinutes": 120,
     "passingScore": 50,
     "maxSubjects": 4,
     "isLocked": false,
