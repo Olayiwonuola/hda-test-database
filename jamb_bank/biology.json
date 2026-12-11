@@ -1,5 +1,30 @@
 [
   {
+    "id": 1796966844105,
+    "alocId": null,
+    "subject": "biology",
+    "year": "2017",
+    "category": "Past Question",
+    "topic": "general",
+    "instruction": "",
+    "image": "",
+    "question": "Which of the following is correct about\nblood transfusion?",
+    "options": {
+      "a": "Group AB can only receive from groups A and B and not from group O",
+      "b": "Group O can receive from groups A and B and from AB",
+      "c": "Group B can only donate to blood group B and not to AB and O",
+      "d": "Group O can donate to groups A, B and AB but cannot receive",
+      "A": "Group AB can only receive from groups A and B and not from group O",
+      "B": "Group O can receive from groups A and B and from AB",
+      "C": "Group B can only donate to blood group B and not to AB and O",
+      "D": "Group O can donate to groups A, B and AB but cannot receive"
+    },
+    "correctOption": "D",
+    "explanation": "",
+    "correct_option": "D",
+    "answer": "D"
+  },
+  {
     "id": "biology_2017_1796965947467_1",
     "year": 2017,
     "subject": "Biology",
