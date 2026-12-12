@@ -262,5 +262,13 @@
     "question_text": "Find the value of t if the standard deviation of 2t, 3t, 4t, 5t, and 6t is √2",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-12T20:09:05.378Z"
+  },
+  {
+    "id": 4,
+    "question_id": "1516",
+    "subject": "Mathematics",
+    "question_text": "Simplify\n(〖25〗<sup>2/3</sup>)÷〖25〗<sup>(1/6)</sup>)/((1/5 )<sup>(7/6)</sup>÷(1/5 )<sp>(1/6)</sup> )",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-12T20:09:26.905Z"
   }
 ]
