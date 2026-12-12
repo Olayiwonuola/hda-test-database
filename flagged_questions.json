@@ -294,5 +294,13 @@
     "question_text": "If ∣∣∣2533x∣∣∣ = ∣∣∣4312x∣∣∣\n, find the value of x.",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-12T20:12:25.886Z"
+  },
+  {
+    "id": 8,
+    "question_id": "1602",
+    "subject": "Mathematics",
+    "question_text": "(0.00256×0.0064)/(0.025 × 0.08)",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-12T20:14:59.551Z"
   }
 ]
