@@ -310,5 +310,13 @@
     "question_text": "If a wire 30 cm long is extended to 30.5 cm by a force of 300 N. find the strain energy of wire",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-12T20:27:09.786Z"
+  },
+  {
+    "id": 10,
+    "question_id": "249",
+    "subject": "Use of English",
+    "question_text": "Between you and _____, he is a liar.",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-12T20:37:45.859Z"
   }
 ]
