@@ -270,5 +270,13 @@
     "question_text": "Simplify\n(〖25〗<sup>2/3</sup>)÷〖25〗<sup>(1/6)</sup>)/((1/5 )<sup>(7/6)</sup>÷(1/5 )<sp>(1/6)</sup> )",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-12T20:09:26.905Z"
+  },
+  {
+    "id": 5,
+    "question_id": "1687",
+    "subject": "Mathematics",
+    "question_text": "Make q the subject of the formula in the equation mn/a<sup>2</sup>− pq/b<sup>2</sup> = 1",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-12T20:09:30.268Z"
   }
 ]
