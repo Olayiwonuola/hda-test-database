@@ -278,5 +278,13 @@
     "question_text": "Make q the subject of the formula in the equation mn/a<sup>2</sup>− pq/b<sup>2</sup> = 1",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-12T20:09:30.268Z"
+  },
+  {
+    "id": 6,
+    "question_id": "1933",
+    "subject": "Mathematics",
+    "question_text": "Evaluate ∫<sub>1</sub> <sup>2</sup>〖(6x<sup>2</sup>-2x)dx〗〗",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-12T20:12:13.684Z"
   }
 ]
