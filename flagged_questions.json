@@ -326,5 +326,13 @@
     "question_text": "What is the valence shell electron configuration of the element with atomic number 17",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-13T17:13:00.036Z"
+  },
+  {
+    "id": 12,
+    "question_id": "3106",
+    "subject": "Chemistry",
+    "question_text": "In the table above, the two compounds that will combine in the presence of an acid catalyst to form compound V are",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-13T17:15:25.095Z"
   }
 ]
