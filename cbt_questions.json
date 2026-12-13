@@ -2,7 +2,7 @@
   "config": {
     "durationMinutes": 120,
     "passingScore": 50,
-    "maxSubjects": 4,
+    "maxSubjects": 1,
     "isLocked": false,
     "startTime": null,
     "nextTestDate": "",
