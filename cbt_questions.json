@@ -4,8 +4,11 @@
     "passingScore": 50,
     "maxSubjects": 4,
     "isLocked": false,
+    "startTime": null,
     "nextTestDate": "",
-    "examTitle": "UTME Practice",
+    "endTime": null,
+    "closesAt": null,
+    "examTitle": "HDA WEEKLY MOCK 01",
     "curator": "Mr Ola"
   },
   "questions": [
