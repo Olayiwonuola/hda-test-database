@@ -397,13 +397,13 @@
     "subject": "Biology",
     "topic": "A2. Evolution & Classification: Monera, Protista, Fungi, and Plantae",
     "type": "UTME",
-    "question": "I. Stomata -> Spirogyra II. Alveoli -> Earthworm III. Malpighian tubule -> Mammal IV. Contractile vacuole -> Protozo",
+    "question": "I. Stomata -> Spirogyra II. Alveoli -> Earthworm III. Malpighian tubule -> Mammal IV. Contractile vacuole -> Protozoa\n\nWhich of the above structures is correctly matched with the organisms in which it is found?",
     "options": {
-      "A": "Which of the above structures is correctly matched with the organisms in which it is found?\nA. II",
+      "A": "II",
       "B": "I",
       "C": "IV",
       "D": "III",
-      "a": "Which of the above structures is correctly matched with the organisms in which it is found?\nA. II",
+      "a": "II",
       "b": "I",
       "c": "IV",
       "d": "III"
