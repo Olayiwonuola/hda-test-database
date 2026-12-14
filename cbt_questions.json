@@ -3,7 +3,7 @@
     "durationMinutes": 3,
     "passingScore": 50,
     "maxSubjects": 1,
-    "isLocked": false,
+    "isLocked": true,
     "startTime": "2026-12-13T20:47:00.000Z",
     "nextTestDate": "2026-12-13T20:47:00.000Z",
     "endTime": "2026-12-14T06:10:00.000Z",
