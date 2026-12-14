@@ -12455,34 +12455,6 @@
     "created_at": "2026-11-26T22:03:18.972Z"
   },
   {
-    "id": "biology_2010_1795730598972_26",
-    "year": 2010,
-    "subject": "Biology",
-    "topic": "A2. Evolution & Classification: Monera, Protista, Fungi, and Plantae",
-    "type": "UTME",
-    "question": "I. Stomata -> Spirogyra II. Alveoli -> Earthworm III. Malpighian tubule -> Mammal IV. Contractile vacuole -> Protozo",
-    "options": {
-      "A": "Which of the above structures is correctly matched with the organisms in which it is found?\nA. III",
-      "B": "II",
-      "C": "I",
-      "D": "IV",
-      "a": "Which of the above structures is correctly matched with the organisms in which it is found?\nA. III",
-      "b": "II",
-      "c": "I",
-      "d": "IV"
-    },
-    "answer": "D",
-    "correctOption": "D",
-    "correct_option": "D",
-    "explanation": "Freshwater protozoa (such as Amoeba and Paramecium) possess contractile vacuoles for osmoregulation, whereas the other three pairings mismatch structures and organisms.",
-    "passage": "",
-    "diagram_url": "",
-    "image": "",
-    "requires_diagram": 0,
-    "content_hash": "ad402cd295783d61ee763fb931db56cfbcdcdc62bb5eaa445a0e92168c4daac6",
-    "created_at": "2026-11-26T22:03:18.972Z"
-  },
-  {
     "id": "biology_2010_1795730598972_29",
     "year": 2010,
     "subject": "Biology",
