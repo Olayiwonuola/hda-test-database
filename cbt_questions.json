@@ -2,7 +2,7 @@
   "config": {
     "durationMinutes": 10,
     "passingScore": 50,
-    "maxSubjects": 1,
+    "maxSubjects": 4,
     "isLocked": false,
     "startTime": "2026-12-14T16:25:00.000Z",
     "nextTestDate": "2026-12-14T16:25:00.000Z",
