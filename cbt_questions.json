@@ -69,34 +69,6 @@
       "createdAt": "2026-12-15T16:18:29.639Z"
     },
     {
-      "id": "cbt_1797351634966_2_7lqnji",
-      "originalJambId": 2433,
-      "subject": "Physics",
-      "year": 2025,
-      "question": "The device that operates using the magnetic effect of electric current is",
-      "options": {
-        "A": "Thermostat",
-        "B": "Rheostat",
-        "C": "Carbon microphone",
-        "D": "Electric bell"
-      },
-      "option_a": "Thermostat",
-      "option_b": "Rheostat",
-      "option_c": "Carbon microphone",
-      "option_d": "Electric bell",
-      "correctOption": "C",
-      "correct_option": "C",
-      "answer": "C",
-      "correctAnswer": "C",
-      "instruction": "",
-      "passage": null,
-      "diagramUrl": "",
-      "image": null,
-      "explanation": "No detailed explanation provided.",
-      "isLive": true,
-      "createdAt": "2026-12-15T16:20:34.966Z"
-    },
-    {
       "id": "cbt_1797351634966_3_cbx6fw",
       "originalJambId": 2456,
       "subject": "Physics",
@@ -123,34 +95,6 @@
       "explanation": "No detailed explanation provided.",
       "isLive": true,
       "createdAt": "2026-12-15T16:20:34.966Z"
-    },
-    {
-      "id": "cbt_1797351733168_2_dvfsow",
-      "originalJambId": 1793277611151,
-      "subject": "Chemistry",
-      "year": 2026,
-      "question": "4+4",
-      "options": {
-        "A": "6",
-        "B": "7",
-        "C": "8",
-        "D": "10"
-      },
-      "option_a": "6",
-      "option_b": "7",
-      "option_c": "8",
-      "option_d": "10",
-      "correctOption": "A",
-      "correct_option": "A",
-      "answer": "A",
-      "correctAnswer": "A",
-      "instruction": "",
-      "passage": null,
-      "diagramUrl": "",
-      "image": null,
-      "explanation": "",
-      "isLive": true,
-      "createdAt": "2026-12-15T16:22:13.168Z"
     },
     {
       "id": "cbt_1797351772033_1_qwbodt",
