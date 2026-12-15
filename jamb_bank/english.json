@@ -1520,25 +1520,6 @@
     "explanation": "No detailed explanation provided."
   },
   {
-    "id": 664,
-    "alocId": "ffa4f098-a27f-4a21-9bdc-451ff62a9ff7",
-    "subject": "english",
-    "year": 2020,
-    "category": "Past Question",
-    "topic": "literature-in-english",
-    "instruction": "This question is based on Bolaji Abdullahi's Sweet Sixteen",
-    "image": "",
-    "question": "How old was Aliya in the Novel?",
-    "options": {
-      "a": "16",
-      "b": "18",
-      "c": "17",
-      "d": "19"
-    },
-    "correctOption": "A",
-    "explanation": "No detailed explanation provided."
-  },
-  {
     "id": 727,
     "alocId": "34d8f9b8-0d07-4009-8f6a-a5246defaae8",
     "subject": "english",
@@ -1591,25 +1572,6 @@
       "b": "cri-ti-CI-sm",
       "c": "cri-TI-ci-sm",
       "d": "CRI-ti-ci-sm"
-    },
-    "correctOption": "D",
-    "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 811,
-    "alocId": "d1143c98-3dcb-4d2a-a9a7-9e5bc236e8a8",
-    "subject": "english",
-    "year": 2020,
-    "category": "Past Question",
-    "topic": "LITERATURE IN ENGLISH",
-    "instruction": "This question is based on Bolaji Abdullahi's Sweet Sixteen",
-    "image": "",
-    "question": "Mr Bello is a/an _______ by profession in the novel?",
-    "options": {
-      "a": "accountant",
-      "b": "engineer",
-      "c": "nurse",
-      "d": "journalist"
     },
     "correctOption": "D",
     "explanation": "No detailed explanation provided."
@@ -2603,25 +2565,6 @@
     "explanation": "No detailed explanation provided."
   },
   {
-    "id": 494,
-    "alocId": "b0816750-c22d-4504-b3ac-1eb6abf8fc20",
-    "subject": "english",
-    "year": 2019,
-    "category": "Past Question",
-    "topic": "literature-in-english",
-    "instruction": "<b>Questions below are based on Bolaji Abdullahi's \"Sweet Sixteen\"</b>",
-    "image": "",
-    "question": "The novel places emphasis on the",
-    "options": {
-      "a": "need for strict parenting and schooling for children",
-      "b": "social disparity between the rich and the poor in the society",
-      "c": "relevance of bridging the communication gap between children and their parents",
-      "d": "abnormalities of the society and the confusion that comes with childishness"
-    },
-    "correctOption": "C",
-    "explanation": "No detailed explanation provided."
-  },
-  {
     "id": 521,
     "alocId": "a9eeabe8-3580-48ba-b57b-1423b3cff42c",
     "subject": "english",
@@ -2695,25 +2638,6 @@
       "d": "runway"
     },
     "correctOption": "C",
-    "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 561,
-    "alocId": "e1dad83b-ad9c-4569-a40c-d2bbaeeee4ee",
-    "subject": "english",
-    "year": 2019,
-    "category": "Past Question",
-    "topic": "LITERATURE IN ENGLISH",
-    "instruction": "<b>Questions below are based on Bolaji Abdullahi's \"Sweet Sixteen\"</b>",
-    "image": "",
-    "question": "In the novel, we learnt that",
-    "options": {
-      "a": "it pays to be diligent and hardworking",
-      "b": "beauty without character is nothing",
-      "c": "love and companionship are a no-go-area for teenagers",
-      "d": "one should follow the propagation of the media"
-    },
-    "correctOption": "B",
     "explanation": "No detailed explanation provided."
   },
   {
@@ -3075,25 +2999,6 @@
       "d": "aunt"
     },
     "correctOption": "A",
-    "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 964,
-    "alocId": "084e9a96-a0a5-4d42-9ded-0bcf97d0e62e",
-    "subject": "english",
-    "year": 2019,
-    "category": "Past Question",
-    "topic": "literature-in-english",
-    "instruction": "<b>Questions below are based on Bolaji Abdullahi's \"Sweet Sixteen\"</b>",
-    "image": "",
-    "question": "The novelist noted that stereoscopic people should be",
-    "options": {
-      "a": "condemned for their bad thinking",
-      "b": "encouraged by admonition",
-      "c": "corrected of their bad thinking",
-      "d": "challenged to take up social responsibilities"
-    },
-    "correctOption": "C",
     "explanation": "No detailed explanation provided."
   },
   {
@@ -4254,25 +4159,6 @@
     },
     "correctOption": "C",
     "explanation": "<p>The correct answer is (C) contestants. The passage describes a boxing match, where two individuals are competing against each other. In this context, the term 'contestants' is appropriate because it refers to people who are participating in a competition or contest, such as a boxing match. The other options do not fit as well: 'assailants' implies attackers, which is not suitable for a sports context; 'disputants' refers to people involved in a dispute, which is not specific to a competition; and 'brawlers' suggests a more informal or chaotic fight, rather than an organized sport like boxing.</p><p><strong>Step-by-step Solution:</strong></p><ol><li>The correct answer is (C) contestants.</li><li>The passage describes a boxing match, where two individuals are competing against each other.</li><li>In this context, the term 'contestants' is appropriate because it refers to people who are participating in a competition or contest, such as a boxing match.</li><li>The other options do not fit as well: 'assailants' implies attackers, which is not suitable for a sports context; 'disputants' refers to people involved in a dispute, which is not specific to a competition; and 'brawlers' suggests a more informal or chaotic fight, rather than an organized sport like boxing.</li></ol><p><strong>Common Mistakes:</strong></p><ul><li><strong>Choosing 'assailants' because it involves fighting.:</strong> 'Assailants' implies attackers, which is not suitable for a sports context like boxing.</li><li><strong>Choosing 'disputants' thinking it means competitors.:</strong> 'Disputants' refers to people in a disagreement, not specifically competitors in a sport.</li><li><strong>Choosing 'brawlers' because it suggests fighting.:</strong> 'Brawlers' implies a chaotic fight, not an organized sport like boxing.</li></ul>"
-  },
-  {
-    "id": 104,
-    "alocId": "bfddbc67-db69-44d7-a4a3-0805c55f2a7f",
-    "subject": "english",
-    "year": 2016,
-    "category": "Past Question",
-    "topic": "english-language",
-    "instruction": "Read the passage carefully and answer the question that follows. <br><br>\nCuriosity is as clear and definite as any of our urges. We wonder what is in a sealed telegram or in a letter which someone else is absorbed or what is being said in the telephone booth or in low conversation. This inquisitiveness is vastly stimulated by jealousy. Suspicion or any hint that we ourselves are directly or indirectly involved in. But there appears to be a fair amount of personal interest in other people's affairs even when they do not concern us except as a mystery to be unravelled or a tale to be told. The reports of a divorce suit will have news 'value' for many weeks, They constitute a story like a novel, a play or a moving picture. This is not an example of pure curiosity. However, since we readily identify ourselves with others' their joys and despair then become our own concern.  <br><br>\n\nAdapted from Harris, W. and L.G Wilson (1963) The University Handbook,New York: Holt Rinehart and Winston",
-    "image": "",
-    "question": "From the passage, it can be deduced that curiosity thrives",
-    "options": {
-      "a": "if we are able to probe into what others are thinking",
-      "b": "through conducts that are inimical to our activities",
-      "c": "if the subject of discussion is of interest to us",
-      "d": "only if we become suspicious of people's motives"
-    },
-    "correctOption": "D",
-    "explanation": "<p>The correct answer is (D) because the passage explains that curiosity is stimulated by personal interest in other people's affairs, even when they do not directly concern us. The passage mentions that curiosity is not just about suspicion or jealousy, but also about unraveling mysteries or tales that interest us. This indicates that curiosity thrives when the subject of discussion is of interest to us, as we become involved in the joys and despairs of others, making their stories our own concern.</p><p><strong>Step-by-step Solution:</strong></p><ol><li>The correct answer is (D) because the passage explains that curiosity is stimulated by personal interest in other people's affairs, even when they do not directly concern us.</li><li>The passage mentions that curiosity is not just about suspicion or jealousy, but also about unraveling mysteries or tales that interest us.</li><li>This indicates that curiosity thrives when the subject of discussion is of interest to us, as we become involved in the joys and despairs of others, making their stories our own concern.</li></ol><p><strong>Common Mistakes:</strong></p><ul><li><strong>Choosing option (A) because it mentions 'conducts that are inimical to our activities'.:</strong> This is incorrect because the passage does not discuss curiosity being related to harmful activities, but rather to personal interest.</li><li><strong>Choosing option (B) thinking curiosity is about probing others' thoughts.:</strong> This is incorrect because the passage focuses on interest in stories and mysteries, not specifically on probing thoughts.</li><li><strong>Choosing option (C) because it mentions suspicion.:</strong> This is incorrect as the passage states curiosity is not solely based on suspicion but also on interest in stories.</li></ul>"
   },
   {
     "id": 106,
@@ -6308,25 +6194,6 @@
     "explanation": "No detailed explanation provided."
   },
   {
-    "id": 123,
-    "alocId": "4a9e16e2-aca3-4617-8044-5b251db33705",
-    "subject": "english",
-    "year": 2013,
-    "category": "Past Question",
-    "topic": "LITERATURE IN ENGLISH",
-    "instruction": "<b>Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel</b>",
-    "image": "",
-    "question": "In the novel, Nwomiko was famous for her",
-    "options": {
-      "a": "lack of spiritual powers",
-      "b": "political struggles",
-      "c": "lack of fighting spirit",
-      "d": "spiritual powers"
-    },
-    "correctOption": "A",
-    "explanation": "<p>In Chukwuemeka Ike's novel 'The Potter's Wheel', the character Nwomiko, also referred to as the Awa woman, is renowned for her spiritual powers. She is particularly known for her ability to handle ogbanje, which are believed to be children who die and are reborn repeatedly. This aspect of her character is highlighted on pages 44-45 of the novel, where her spiritual prowess is discussed.</p><p><strong>Step-by-step Solution:</strong></p><ol><li>In Chukwuemeka Ike's novel 'The Potter's Wheel', the character Nwomiko, also referred to as the Awa woman, is renowned for her spiritual powers.</li><li>She is particularly known for her ability to handle ogbanje, which are believed to be children who die and are reborn repeatedly.</li><li>This aspect of her character is highlighted on pages 44-45 of the novel, where her spiritual prowess is discussed.</li></ol><p><strong>Common Mistakes:</strong></p><ul><li><strong>Choosing option (B) political struggles.:</strong> Nwomiko is not involved in political struggles; her fame is due to her spiritual abilities.</li><li><strong>Selecting option (C) lack of spiritual powers.:</strong> This contradicts the text, as Nwomiko is specifically noted for having spiritual powers.</li><li><strong>Picking option (D) lack of fighting spirit.:</strong> This option is unrelated to Nwomiko's character, who is known for her spiritual strength, not a lack of fighting spirit.</li></ul>"
-  },
-  {
     "id": 124,
     "alocId": "cf9e6f9b-b2aa-4a2e-9f20-b0b948076f8c",
     "subject": "english",
@@ -6382,25 +6249,6 @@
     },
     "correctOption": "B",
     "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 145,
-    "alocId": "fb4b6e4c-a24e-4e8e-af98-ec648af0d194",
-    "subject": "english",
-    "year": 2013,
-    "category": "Past Question",
-    "topic": "literature-in-english",
-    "instruction": "<b>Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel</b>",
-    "image": "",
-    "question": "In the novel , the people of Umuchkuwu likened Samuel to",
-    "options": {
-      "a": "An ancestral spirit",
-      "b": "A chief priest",
-      "c": "A fisherman",
-      "d": "A swimmer"
-    },
-    "correctOption": "A",
-    "explanation": "<p>In Chukwuemeka Ike's novel 'The Potter's Wheel', the people of Umuchukwu liken Samuel to an ancestral spirit. This comparison is made to emphasize Samuel's unique qualities or the aura he possesses that sets him apart from others in the community. Ancestral spirits in many African cultures are revered and considered to have special powers or wisdom, which might be why Samuel is compared to one. This likening is significant as it highlights his importance or the role he plays in the narrative.</p><p><strong>Step-by-step Solution:</strong></p><ol><li>In Chukwuemeka Ike's novel 'The Potter's Wheel', the people of Umuchukwu liken Samuel to an ancestral spirit.</li><li>This comparison is made to emphasize Samuel's unique qualities or the aura he possesses that sets him apart from others in the community.</li><li>Ancestral spirits in many African cultures are revered and considered to have special powers or wisdom, which might be why Samuel is compared to one.</li><li>This likening is significant as it highlights his importance or the role he plays in the narrative.</li></ol><p><strong>Common Mistakes:</strong></p><ul><li><strong>Choosing 'A chief priest' instead of 'An ancestral spirit'.:</strong> A chief priest is a religious leader, which is different from the mystical and revered nature of an ancestral spirit.</li><li><strong>Selecting 'A fisherman' or 'A swimmer'.:</strong> These options do not align with the cultural or symbolic significance intended by the comparison to an ancestral spirit.</li><li><strong>Not understanding the cultural context of an ancestral spirit.:</strong> Failing to grasp the cultural significance can lead to misinterpretation of the character's role or symbolism in the story.</li></ul>"
   },
   {
     "id": 158,
@@ -6764,25 +6612,6 @@
     "explanation": "No detailed explanation provided."
   },
   {
-    "id": 547,
-    "alocId": "8ffb4310-a2e8-4b1d-a604-4e62d671b766",
-    "subject": "english",
-    "year": 2013,
-    "category": "Past Question",
-    "topic": "LITERATURE IN ENGLISH",
-    "instruction": "<b>Questions 21 - 30 are based on Chukwuemeka Ike's The Potter's Wheel</b>",
-    "image": "",
-    "question": "In the novel the 'pad' was a symbol of",
-    "options": {
-      "a": "Success",
-      "b": "Unity",
-      "c": "Failure",
-      "d": "Love"
-    },
-    "correctOption": "C",
-    "explanation": "No detailed explanation provided."
-  },
-  {
     "id": 568,
     "alocId": "31b3ecec-e79c-4cff-9ebe-3bd1afea4483",
     "subject": "english",
@@ -7120,25 +6949,6 @@
       "b": "with",
       "c": "about",
       "d": "for"
-    },
-    "correctOption": "C",
-    "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 881,
-    "alocId": "e28580a2-490f-491b-a7be-1d618b239b84",
-    "subject": "english",
-    "year": 2013,
-    "category": "Past Question",
-    "topic": "LITERATURE IN ENGLISH",
-    "instruction": "<b>Questions 31 - 35 are based on Jerry Agada’s \nThe Successors.</b>",
-    "image": "",
-    "question": "It can be inferred from the novel that Mr, \nEze was Terkura Atsen’s",
-    "options": {
-      "a": "business partner",
-      "b": "uncle",
-      "c": "role model",
-      "d": "boss."
     },
     "correctOption": "C",
     "explanation": "No detailed explanation provided."
@@ -11986,25 +11796,6 @@
       "d": "revivalist"
     },
     "correctOption": "A",
-    "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 573,
-    "alocId": "85cf309f-35f3-4c97-b9bb-72929b9d2051",
-    "subject": "english",
-    "year": 2006,
-    "category": "Past Question",
-    "topic": "english-language",
-    "instruction": "choose the option nearest in meaning to the word or phrase in italics",
-    "image": "",
-    "question": "77. The recommended novel has a <i>convoluted</i> theme",
-    "options": {
-      "a": "a simple",
-      "b": "an attractive",
-      "c": "a disgusting",
-      "d": "a complicated"
-    },
-    "correctOption": "D",
     "explanation": "No detailed explanation provided."
   },
   {
@@ -18636,38 +18427,6 @@
     "source": "novel_guide"
   },
   {
-    "id": "q_lekki_12_1795388813312_9",
-    "alocId": null,
-    "subject": "english",
-    "year": "2027",
-    "category": "Novel Text",
-    "type": "Novel Text",
-    "topic": "The Lekki Headmaster",
-    "instruction": "",
-    "image": "",
-    "question": "What does Bepo's ultimate decision at the end of the novel suggest about national development?",
-    "options": {
-      "a": "Everyone should stay in Nigeria regardless of their circumstances",
-      "b": "True fulfillment and nation-building require dedicated citizens who choose to invest their talents at home",
-      "c": "Foreign education has no value for Nigerians",
-      "d": "Private schools pay better than jobs in the United Kingdom",
-      "A": "Everyone should stay in Nigeria regardless of their circumstances",
-      "B": "True fulfillment and nation-building require dedicated citizens who choose to invest their talents at home",
-      "C": "Foreign education has no value for Nigerians",
-      "D": "Private schools pay better than jobs in the United Kingdom"
-    },
-    "answer": "B",
-    "correctOption": "B",
-    "correct_option": "B",
-    "explanation": "Bepo's return (\"My heart is here!\") underscores the theme of patriotism and finding purpose in building one's home country.",
-    "question_tags": [
-      "the-lekki-headmaster",
-      "novel",
-      "chapter-12"
-    ],
-    "source": "novel_guide"
-  },
-  {
     "id": "q_lekki_1_1795388813312_10",
     "alocId": null,
     "subject": "english",
@@ -22892,38 +22651,6 @@
     "source": "novel_guide"
   },
   {
-    "id": "q_lekki_10_1795389149243_12",
-    "alocId": null,
-    "subject": "english",
-    "year": "2027",
-    "category": "Novel Text",
-    "type": "Novel Text",
-    "topic": "The Lekki Headmaster",
-    "instruction": "",
-    "image": "",
-    "question": "How does Chapter 10 contribute to the novel's portrayal of the \"japa\" experience?",
-    "options": {
-      "a": "It shows that preparing to leave Nigeria involves exhausting bureaucratic stress and extra financial costs",
-      "b": "It proves that Nigerian government offices operate with instant efficiency",
-      "c": "It suggests that only residents of Ibadan can obtain passports",
-      "d": "It shows that NIN is not required for international travel",
-      "A": "It shows that preparing to leave Nigeria involves exhausting bureaucratic stress and extra financial costs",
-      "B": "It proves that Nigerian government offices operate with instant efficiency",
-      "C": "It suggests that only residents of Ibadan can obtain passports",
-      "D": "It shows that NIN is not required for international travel"
-    },
-    "answer": "A",
-    "correctOption": "A",
-    "correct_option": "A",
-    "explanation": "The chapter illustrates the frustrating administrative hurdles—crowds, middlemen, and NIN delays—that emigrants must endure before leaving[cite: 6].",
-    "question_tags": [
-      "the-lekki-headmaster",
-      "novel",
-      "chapter-10"
-    ],
-    "source": "novel_guide"
-  },
-  {
     "id": "q_lekki_10_1795389149243_13",
     "alocId": null,
     "subject": "english",
@@ -23812,38 +23539,6 @@
     "correctOption": "B",
     "correct_option": "B",
     "explanation": "Overjoyed to see their beloved headmaster back, the students erupt in celebration[cite: 6].",
-    "question_tags": [
-      "the-lekki-headmaster",
-      "novel",
-      "chapter-12"
-    ],
-    "source": "novel_guide"
-  },
-  {
-    "id": "q_lekki_12_1795389149243_41",
-    "alocId": null,
-    "subject": "english",
-    "year": "2027",
-    "category": "Novel Text",
-    "type": "Novel Text",
-    "topic": "The Lekki Headmaster",
-    "instruction": "",
-    "image": "",
-    "question": "What psychological role does Bepo's airport dream play in the resolution of the novel?",
-    "options": {
-      "a": "It is a meaningless dream caused by airport noise",
-      "b": "It acts as his subconscious awakening, confirming that leaving Nigeria feels like voluntary enslavement against his true calling",
-      "c": "It convinces him that flying is medically unsafe",
-      "d": "It reminds him that he left his luggage with his landlord",
-      "A": "It is a meaningless dream caused by airport noise",
-      "B": "It acts as his subconscious awakening, confirming that leaving Nigeria feels like voluntary enslavement against his true calling",
-      "C": "It convinces him that flying is medically unsafe",
-      "D": "It reminds him that he left his luggage with his landlord"
-    },
-    "answer": "B",
-    "correctOption": "B",
-    "correct_option": "B",
-    "explanation": "The nightmare fuses the Badagry slave-ship imagery with his reluctance to leave, crystalizing his realization that his true purpose is in Nigeria[cite: 6].",
     "question_tags": [
       "the-lekki-headmaster",
       "novel",
