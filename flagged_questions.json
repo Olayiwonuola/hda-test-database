@@ -350,5 +350,13 @@
     "question_text": "When the adults have reach a certain degree of weakness, the process of binary fission is replaced by conjugation in",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-17T07:45:10.326Z"
+  },
+  {
+    "id": 15,
+    "question_id": "3585",
+    "subject": "Chemistry",
+    "question_text": "The order in which a mixture of sand ammonium chloride and sodium chloride can be separated is",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-17T07:47:50.721Z"
   }
 ]
