@@ -358,5 +358,13 @@
     "question_text": "The order in which a mixture of sand ammonium chloride and sodium chloride can be separated is",
     "exam_mode": "JAMB Practice",
     "created_at": "2026-12-17T07:47:50.721Z"
+  },
+  {
+    "id": 16,
+    "question_id": "3768",
+    "subject": "Chemistry",
+    "question_text": "What is the valence shell electron configuration of the element with atomic number 17",
+    "exam_mode": "JAMB Practice",
+    "created_at": "2026-12-17T07:49:37.886Z"
   }
 ]
