@@ -1268,11 +1268,11 @@
       "A": "wholesale",
       "B": "imported",
       "C": "retailed",
-      "D": "exporte\nd.",
+      "D": "exported",
       "a": "wholesale",
       "b": "imported",
       "c": "retailed",
-      "d": "exporte\nd."
+      "d": "exported"
     },
     "optionA": "wholesale",
     "optionB": "imported",
