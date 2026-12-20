@@ -2877,7 +2877,7 @@
     "subject": "Biology",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Which mode of nutrition is shown by mistletoe (Loranthus)?",
+    "question": "Which mode of nutrition is shown by mistletoe?",
     "options": {
       "A": "Holozoic",
       "B": "Saprophytic",
@@ -3595,39 +3595,6 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "835fcd65e6c9a6f3364ede3ec42e8640a906b1f636ff9dcba6ccf1780a5806e7",
-    "created_at": "2026-12-19T23:34:30.191Z"
-  },
-  {
-    "id": "biology_2026_1797723270191_38",
-    "year": 2026,
-    "subject": "Biology",
-    "topic": "General Practice",
-    "type": "UTME",
-    "question": "Short-sightedness (myopi",
-    "options": {
-      "A": "is corrected using a\nA. convex lens",
-      "B": "concave lens",
-      "C": "cylindrical lens",
-      "D": "bifocal lens only",
-      "a": "is corrected using a\nA. convex lens",
-      "b": "concave lens",
-      "c": "cylindrical lens",
-      "d": "bifocal lens only"
-    },
-    "optionA": "is corrected using a\nA. convex lens",
-    "optionB": "concave lens",
-    "optionC": "cylindrical lens",
-    "optionD": "bifocal lens only",
-    "answer": "B",
-    "correctOption": "B",
-    "correct_option": "B",
-    "explanation": "Concave (diverging) lenses focus light back onto the retina.",
-    "passage": "",
-    "diagram_url": "",
-    "diagramUrl": "",
-    "image": "",
-    "requires_diagram": 0,
-    "content_hash": "062a019fc49bb04b86c042a71dc8a3ef1a260b2689f7e2a312e01d0aea0976e7",
     "created_at": "2026-12-19T23:34:30.191Z"
   },
   {
