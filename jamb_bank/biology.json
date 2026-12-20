@@ -219,14 +219,14 @@
     "type": "UTME",
     "question": "Which of the following vertebrates is poikilothermic and undergoes external fertilization?",
     "options": {
-      "A": "Lizard (Agam\na)",
-      "B": "Toad (Bufo)",
-      "C": "Pigeon (Columb\na)",
-      "D": "Rabbit (Oryctolagus)",
-      "a": "Lizard (Agam\na)",
-      "b": "Toad (Bufo)",
-      "c": "Pigeon (Columb\na)",
-      "d": "Rabbit (Oryctolagus)"
+      "A": "Lizard ",
+      "B": "Toad (",
+      "C": "Pigeon ",
+      "D": "Rabbit ",
+      "a": "Lizard ",
+      "b": "Toad (",
+      "c": "Pigeon ",
+      "d": "Rabbit "
     },
     "optionA": "Lizard (Agam\na)",
     "optionB": "Toad (Bufo)",
