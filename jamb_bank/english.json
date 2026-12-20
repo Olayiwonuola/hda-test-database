@@ -636,7 +636,7 @@
     "correctOption": "D",
     "correct_option": "D",
     "explanation": "*Common* describes a widespread spending pattern.",
-    "instruction": "Fill gaps 16 to 25 with the most appropriate option.",
+    "instruction": "Passage: Many Nigerians are yet to appreciate the importance of [16] good food. The major reason for this lack of [17] is to be [18] in the pattern of spending [19] among the people of this country. This pattern is characterized by lack of [20], which is evident in the wasteful spending habit of Nigerians, a good number of whom are quite [21] when it comes to buying clothes. This [22] for expensive clothes has been brought about by the belief that it is appearance that [23] the type of person one is. But it is important to realize that good food [24] one [25] from diseases.\nInstruction: Fill gaps 16 to 25 with the most appropriate option.",
     "passage": "",
     "diagram_url": "",
     "diagramUrl": "",
