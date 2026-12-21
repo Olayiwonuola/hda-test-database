@@ -11162,11 +11162,11 @@
       "A": "grinded",
       "B": "grounded",
       "C": "ground",
-      "D": "grin\nd.",
+      "D": "grind",
       "a": "grinded",
       "b": "grounded",
       "c": "ground",
-      "d": "grin\nd."
+      "d": "grind"
     },
     "optionA": "grinded",
     "optionB": "grounded",
@@ -11259,7 +11259,7 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "His chances in the games ... seriously jeopardize\nd.",
+    "question": "His chances in the games ... seriously jeopardized.",
     "options": {
       "A": "have been",
       "B": "has been",
