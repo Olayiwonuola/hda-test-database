@@ -38793,12 +38793,12 @@
     "options": {
       "A": "adrenal gland",
       "B": "thyroid gland",
-      "C": "mammarygland",
-      "D": "parathyroid glan\nd.\nUse the diagram below to answer questions 28 and 29",
+      "C": "mammary gland",
+      "D": "parathyroid gland",
       "a": "adrenal gland",
       "b": "thyroid gland",
-      "c": "mammarygland",
-      "d": "parathyroid glan\nd.\nUse the diagram below to answer questions 28 and 29"
+      "c": "mammary gland",
+      "d": "parathyroid gland"
     },
     "answer": "A",
     "correctOption": "A",
