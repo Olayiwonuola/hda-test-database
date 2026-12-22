@@ -2691,7 +2691,7 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 97",
+    "question": "",
     "options": {
       "A": "interpreter",
       "B": "impossible",
@@ -2725,15 +2725,15 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 98",
+    "question": "",
     "options": {
       "A": "impound",
       "B": "canoe",
-      "C": "subject (ver\nb)",
+      "C": "subject (verb)",
       "D": "knowledge.",
       "a": "impound",
       "b": "canoe",
-      "c": "subject (ver\nb)",
+      "c": "subject (verb)",
       "d": "knowledge."
     },
     "optionA": "impound",
@@ -8233,16 +8233,16 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 90",
+    "question": "",
     "options": {
       "A": "hope",
       "B": "coast",
       "C": "cost",
-      "D": "won’t.",
+      "D": "won’t",
       "a": "hope",
       "b": "coast",
       "c": "cost",
-      "d": "won’t."
+      "d": "won’t"
     },
     "optionA": "hope",
     "optionB": "coast",
@@ -8267,16 +8267,16 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 91",
+    "question": "",
     "options": {
       "A": "naught",
       "B": "north",
       "C": "spot",
-      "D": "law.",
+      "D": "law",
       "a": "naught",
       "b": "north",
       "c": "spot",
-      "d": "law."
+      "d": "law"
     },
     "optionA": "naught",
     "optionB": "north",
@@ -8369,16 +8369,16 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 95",
+    "question": "",
     "options": {
       "A": "shoe",
       "B": "ocean",
       "C": "chef",
-      "D": "chief.",
+      "D": "chief",
       "a": "shoe",
       "b": "ocean",
       "c": "chef",
-      "d": "chief."
+      "d": "chief"
     },
     "optionA": "shoe",
     "optionB": "ocean",
@@ -8403,16 +8403,16 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 96",
+    "question": "",
     "options": {
       "A": "laugh",
       "B": "off",
       "C": "wife",
-      "D": "of.",
+      "D": "of",
       "a": "laugh",
       "b": "off",
       "c": "wife",
-      "d": "of."
+      "d": "of"
     },
     "optionA": "laugh",
     "optionB": "off",
@@ -14523,7 +14523,7 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 90",
+    "question": "",
     "options": {
       "A": "Interlocutor",
       "B": "Opportunity",
@@ -14557,7 +14557,7 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "Question 91",
+    "question": "",
     "options": {
       "A": "Interrupt",
       "B": "Contribute",
