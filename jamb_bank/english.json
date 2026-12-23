@@ -603,7 +603,7 @@
     "correct_option": "B",
     "explanation": "*Plumb the depths of horror* means to sink to the lowest, most dismal level of disappointment.",
     "instruction": "",
-    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "passage": "",
     "diagram_url": "",
     "diagramUrl": "",
     "image": "",
@@ -651,7 +651,7 @@
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "He is a clinging chil\nd.",
+    "question": "He is a clinging child.",
     "options": {
       "A": "He is possessive",
       "B": "He likes to cling to his sister",
