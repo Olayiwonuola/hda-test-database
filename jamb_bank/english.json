@@ -1,5 +1,651 @@
 [
   {
+    "id": "english_2013_1798021253445_2",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Which of the following is true according to the passage?",
+    "options": {
+      "A": "Pots can be made quickly and correctly",
+      "B": "A pot thrown on a wheel is less likely to break",
+      "C": "The potter does not have to work hard if he uses the wheel",
+      "D": "Anyone, with almost no training, can run pots on a wheel.",
+      "a": "Pots can be made quickly and correctly",
+      "b": "A pot thrown on a wheel is less likely to break",
+      "c": "The potter does not have to work hard if he uses the wheel",
+      "d": "Anyone, with almost no training, can run pots on a wheel."
+    },
+    "optionA": "Pots can be made quickly and correctly",
+    "optionB": "A pot thrown on a wheel is less likely to break",
+    "optionC": "The potter does not have to work hard if he uses the wheel",
+    "optionD": "Anyone, with almost no training, can run pots on a wheel.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "The final sentence states that using this method, a small or medium-sized pot can be made quickly and accurately.",
+    "instruction": "",
+    "passage": "In 1951, the Government decided to start a Pottery Training Centre where new and more advanced technical methods, especially glazing, could be taught. The centre was intended to serve the whole of the defunct Northern Region, and there were several reasons for choosing Abuja. The first was the excellence of the traditional pottery made in the Emirate. Secondly, firewood is plentiful; this is a most important consideration, because in the making of glazed pottery, more firewood than clay is required. Thirdly, there are good clays, and good local sources for the raw materials needed for the glazes. Fourthly, water, which is another important raw material, is plentiful. Finally, Abuja is in a central position for the whole region and is a town where learners from many different parts can find a congenial temporary home, and where the Emir and his Council are actively interested in the project. Nearly all the making is done by a process called throwing, so called because the lumps of clay are thrown by the potter onto a wheel-head. They are weighed out so that each pot will be roughly the same size; for example, for making pint-sized jugs, the lumps of clay will be one and a half kilogrammes. The potter sits on the saddle of the wheel and spins it by pushing a pedal with his left foot. He has a bowl of water, a loofah, a bamboo knife, a pointed stick or porcupine quill, a wooden-smoothing tool which potters call a rib, and a piece of wire-like object that is used for wedging. He makes the wheel-head slightly damp, and throws the lumps into the middle. The first work is to force the lump to the centre, then he presses his thumb into the middle of the lump, using water to keep it slippery. When the bottom is of the right thickness, he begins to draw up the walls until they are of the right height. Then he shapes the belly and shoulder of the pot. He trims off any waste clay. In this way, a small and medium-sized pot can be made quickly and accurately.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "f401babd33747277f3dff9b080bc0a5e7ef45005659a5becaa897b6dd1746f0f",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_3",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "From the passage, how does a potter make several pots of almost identical size?",
+    "options": {
+      "A": "By weighing the lumps of clay",
+      "B": "By having the right tools",
+      "C": "By knowing what to do from experience",
+      "D": "By having the knowledge of different pots.",
+      "a": "By weighing the lumps of clay",
+      "b": "By having the right tools",
+      "c": "By knowing what to do from experience",
+      "d": "By having the knowledge of different pots."
+    },
+    "optionA": "By weighing the lumps of clay",
+    "optionB": "By having the right tools",
+    "optionC": "By knowing what to do from experience",
+    "optionD": "By having the knowledge of different pots.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "The passage states that the lumps of clay are weighed out so that each pot will be roughly the same size.",
+    "instruction": "",
+    "passage": "In 1951, the Government decided to start a Pottery Training Centre where new and more advanced technical methods, especially glazing, could be taught. The centre was intended to serve the whole of the defunct Northern Region, and there were several reasons for choosing Abuja. The first was the excellence of the traditional pottery made in the Emirate. Secondly, firewood is plentiful; this is a most important consideration, because in the making of glazed pottery, more firewood than clay is required. Thirdly, there are good clays, and good local sources for the raw materials needed for the glazes. Fourthly, water, which is another important raw material, is plentiful. Finally, Abuja is in a central position for the whole region and is a town where learners from many different parts can find a congenial temporary home, and where the Emir and his Council are actively interested in the project. Nearly all the making is done by a process called throwing, so called because the lumps of clay are thrown by the potter onto a wheel-head. They are weighed out so that each pot will be roughly the same size; for example, for making pint-sized jugs, the lumps of clay will be one and a half kilogrammes. The potter sits on the saddle of the wheel and spins it by pushing a pedal with his left foot. He has a bowl of water, a loofah, a bamboo knife, a pointed stick or porcupine quill, a wooden-smoothing tool which potters call a rib, and a piece of wire-like object that is used for wedging. He makes the wheel-head slightly damp, and throws the lumps into the middle. The first work is to force the lump to the centre, then he presses his thumb into the middle of the lump, using water to keep it slippery. When the bottom is of the right thickness, he begins to draw up the walls until they are of the right height. Then he shapes the belly and shoulder of the pot. He trims off any waste clay. In this way, a small and medium-sized pot can be made quickly and accurately.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "ee0246978bbdec2a7610655731eec665bc0a2fcd3dc26aa6eac23431cd5639c9",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_4",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "The phrase *trims off any waste clay* in the passage means to",
+    "options": {
+      "A": "force the clay to the different colours",
+      "B": "cut the clay",
+      "C": "there are different colours in the clay",
+      "D": "cut away unnecessary parts.",
+      "a": "force the clay to the different colours",
+      "b": "cut the clay",
+      "c": "there are different colours in the clay",
+      "d": "cut away unnecessary parts."
+    },
+    "optionA": "force the clay to the different colours",
+    "optionB": "cut the clay",
+    "optionC": "there are different colours in the clay",
+    "optionD": "cut away unnecessary parts.",
+    "answer": "D",
+    "correctOption": "D",
+    "correct_option": "D",
+    "explanation": "*Trims off* means to neatly remove excess or unwanted material.",
+    "instruction": "",
+    "passage": "In 1951, the Government decided to start a Pottery Training Centre where new and more advanced technical methods, especially glazing, could be taught. The centre was intended to serve the whole of the defunct Northern Region, and there were several reasons for choosing Abuja. The first was the excellence of the traditional pottery made in the Emirate. Secondly, firewood is plentiful; this is a most important consideration, because in the making of glazed pottery, more firewood than clay is required. Thirdly, there are good clays, and good local sources for the raw materials needed for the glazes. Fourthly, water, which is another important raw material, is plentiful. Finally, Abuja is in a central position for the whole region and is a town where learners from many different parts can find a congenial temporary home, and where the Emir and his Council are actively interested in the project. Nearly all the making is done by a process called throwing, so called because the lumps of clay are thrown by the potter onto a wheel-head. They are weighed out so that each pot will be roughly the same size; for example, for making pint-sized jugs, the lumps of clay will be one and a half kilogrammes. The potter sits on the saddle of the wheel and spins it by pushing a pedal with his left foot. He has a bowl of water, a loofah, a bamboo knife, a pointed stick or porcupine quill, a wooden-smoothing tool which potters call a rib, and a piece of wire-like object that is used for wedging. He makes the wheel-head slightly damp, and throws the lumps into the middle. The first work is to force the lump to the centre, then he presses his thumb into the middle of the lump, using water to keep it slippery. When the bottom is of the right thickness, he begins to draw up the walls until they are of the right height. Then he shapes the belly and shoulder of the pot. He trims off any waste clay. In this way, a small and medium-sized pot can be made quickly and accurately.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "d6a30434978c6631b2c00282914a220a66e8d0616b43539f098e9be7ff9e4c77",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_5",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Which of the following is true according to the passage?",
+    "options": {
+      "A": "Music can enhance evaluation performance",
+      "B": "All listeners are music makers",
+      "C": "All artists are objective in their feelings",
+      "D": "Music influences feelings at different levels.",
+      "a": "Music can enhance evaluation performance",
+      "b": "All listeners are music makers",
+      "c": "All artists are objective in their feelings",
+      "d": "Music influences feelings at different levels."
+    },
+    "optionA": "Music can enhance evaluation performance",
+    "optionB": "All listeners are music makers",
+    "optionC": "All artists are objective in their feelings",
+    "optionD": "Music influences feelings at different levels.",
+    "answer": "D",
+    "correctOption": "D",
+    "correct_option": "D",
+    "explanation": "Music affects listeners' emotions at varying depths. (Note: Passage II was omitted in the raw text.)",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "f0bf83dbeb8462d76283bffb1c5fd4c7dff835fc68792fd3ca1ecb0c75cb499c",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_6",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "The expression *stage and hall*, as used in the passage, means the",
+    "options": {
+      "A": "artist and the audience",
+      "B": "producer and the director",
+      "C": "director and audience",
+      "D": "artiste and his musi\nc.",
+      "a": "artist and the audience",
+      "b": "producer and the director",
+      "c": "director and audience",
+      "d": "artiste and his musi\nc."
+    },
+    "optionA": "artist and the audience",
+    "optionB": "producer and the director",
+    "optionC": "director and audience",
+    "optionD": "artiste and his musi\nc.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "*Stage* represents performers and *hall* represents the seated audience. (Note: Passage II was omitted in the raw text.)",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "c6ab17513d716d176ca2b53d24ef63bc10a3b5aad338a28888f48f0d3939136c",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_7",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "From the passage, it can be deduced that music is",
+    "options": {
+      "A": "better appreciated in a crowd",
+      "B": "better appreciated when we are happy",
+      "C": "better appreciated by professional critics",
+      "D": "appreciated as the environment dictates.",
+      "a": "better appreciated in a crowd",
+      "b": "better appreciated when we are happy",
+      "c": "better appreciated by professional critics",
+      "d": "appreciated as the environment dictates."
+    },
+    "optionA": "better appreciated in a crowd",
+    "optionB": "better appreciated when we are happy",
+    "optionC": "better appreciated by professional critics",
+    "optionD": "appreciated as the environment dictates.",
+    "answer": "D",
+    "correctOption": "D",
+    "correct_option": "D",
+    "explanation": "Context and setting shape how listeners respond to music. (Note: Passage II was omitted in the raw text.)",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "d6607987ba0dbb4230f8e84e4cc5b144f0889c78a21522a394b96a718008b753",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_8",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "According to the writer, live performances provide a special excitement because they are",
+    "options": {
+      "A": "interactive",
+      "B": "error-free and original",
+      "C": "educative",
+      "D": "stage-manage\nd.",
+      "a": "interactive",
+      "b": "error-free and original",
+      "c": "educative",
+      "d": "stage-manage\nd."
+    },
+    "optionA": "interactive",
+    "optionB": "error-free and original",
+    "optionC": "educative",
+    "optionD": "stage-manage\nd.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "Direct exchange between performers and the audience makes live music uniquely exciting. (Note: Passage II was omitted in the raw text.)",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "e18bf94398043d0e3807f3743475aebc3e6e5f09ce824a8ad5212a6db2151664",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_9",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "According to the passage, music plays a vital role in human society because",
+    "options": {
+      "A": "it is easy to appreciate music",
+      "B": "stage performance is the most popular music opportunity",
+      "C": "everybody can listen to music through the CD, MP3 and DVD",
+      "D": "music provides enjoyment and relief.",
+      "a": "it is easy to appreciate music",
+      "b": "stage performance is the most popular music opportunity",
+      "c": "everybody can listen to music through the CD, MP3 and DVD",
+      "d": "music provides enjoyment and relief."
+    },
+    "optionA": "it is easy to appreciate music",
+    "optionB": "stage performance is the most popular music opportunity",
+    "optionC": "everybody can listen to music through the CD, MP3 and DVD",
+    "optionD": "music provides enjoyment and relief.",
+    "answer": "D",
+    "correctOption": "D",
+    "correct_option": "D",
+    "explanation": "Its broad social value lies in bringing pleasure and emotional relief. (Note: Passage II was omitted in the raw text.)",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "8c731c824995087e17fd6e6528d9d3571ab4e9fab2de33052cbff796dfea55d4",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_10",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 11",
+    "options": {
+      "A": "occurrences",
+      "B": "resources",
+      "C": "laws",
+      "D": "programmes.",
+      "a": "occurrences",
+      "b": "resources",
+      "c": "laws",
+      "d": "programmes."
+    },
+    "optionA": "occurrences",
+    "optionB": "resources",
+    "optionC": "laws",
+    "optionD": "programmes.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "Rare natural events are called *occurrences*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "4909a7bcc50722fea4ed6edd55e90e0ee50e36909c9c0774cf8ee18c0efcca1d",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_11",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 12",
+    "options": {
+      "A": "exhaustion",
+      "B": "eruption",
+      "C": "expulsion",
+      "D": "insurrection.",
+      "a": "exhaustion",
+      "b": "eruption",
+      "c": "expulsion",
+      "d": "insurrection."
+    },
+    "optionA": "exhaustion",
+    "optionB": "eruption",
+    "optionC": "expulsion",
+    "optionD": "insurrection.",
+    "answer": "B",
+    "correctOption": "B",
+    "correct_option": "B",
+    "explanation": "Volcanoes undergo *eruption*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "2763da8b874dd458608bf4b927fc93301baa5831badd8340c8d151841cf094ed",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253445_12",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 13",
+    "options": {
+      "A": "skate",
+      "B": "snow",
+      "C": "scale",
+      "D": "scanner.",
+      "a": "skate",
+      "b": "snow",
+      "c": "scale",
+      "d": "scanner."
+    },
+    "optionA": "skate",
+    "optionB": "snow",
+    "optionC": "scale",
+    "optionD": "scanner.",
+    "answer": "C",
+    "correctOption": "C",
+    "correct_option": "C",
+    "explanation": "*On this scale* refers to the magnitude of the event.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "e3ea2d11ce0ea2b00f370fab6b9c19cc2e14186a0faa068eb54b64f4f0b9bc12",
+    "created_at": "2026-12-23T10:20:53.445Z"
+  },
+  {
+    "id": "english_2013_1798021253446_13",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 14",
+    "options": {
+      "A": "pressure volume",
+      "B": "pressure air",
+      "C": "pressure gauge",
+      "D": "pressure waves.",
+      "a": "pressure volume",
+      "b": "pressure air",
+      "c": "pressure gauge",
+      "d": "pressure waves."
+    },
+    "optionA": "pressure volume",
+    "optionB": "pressure air",
+    "optionC": "pressure gauge",
+    "optionD": "pressure waves.",
+    "answer": "D",
+    "correctOption": "D",
+    "correct_option": "D",
+    "explanation": "Explosions generate atmospheric *pressure waves*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "a8b241c363ca47b40c75b3db62f67cccbbc2f901a0c80a97bec01f28a31cee99",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_14",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 15",
+    "options": {
+      "A": "commotion",
+      "B": "detonation",
+      "C": "distortion",
+      "D": "reduction.",
+      "a": "commotion",
+      "b": "detonation",
+      "c": "distortion",
+      "d": "reduction."
+    },
+    "optionA": "commotion",
+    "optionB": "detonation",
+    "optionC": "distortion",
+    "optionD": "reduction.",
+    "answer": "B",
+    "correctOption": "B",
+    "correct_option": "B",
+    "explanation": "A bomb explosion is formally called a *detonation*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "cbf85ae97975ee3ee89bed6d8108a535ddaab38aa438be8d633274e52ecfdc1e",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_15",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 16",
+    "options": {
+      "A": "temperature",
+      "B": "class",
+      "C": "profile",
+      "D": "way.",
+      "a": "temperature",
+      "b": "class",
+      "c": "profile",
+      "d": "way."
+    },
+    "optionA": "temperature",
+    "optionB": "class",
+    "optionC": "profile",
+    "optionD": "way.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "The surrounding air is heated to an enormously high *temperature*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "c43c6e10947b9728697e821ecc7c977906b2af083bb4d3f7b6e39ce246f2f5d0",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_16",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 17",
+    "options": {
+      "A": "fireballs",
+      "B": "fireworks",
+      "C": "fire smokes",
+      "D": "firearms.",
+      "a": "fireballs",
+      "b": "fireworks",
+      "c": "fire smokes",
+      "d": "firearms."
+    },
+    "optionA": "fireballs",
+    "optionB": "fireworks",
+    "optionC": "fire smokes",
+    "optionD": "firearms.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "Expanding incandescent gases form massive *fireballs*.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "2c724cc78b13e113388243a3585482d7086982a02080d060d7095159f89c830e",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_17",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 18",
+    "options": {
+      "A": "shocktherapy",
+      "B": "shockwaves",
+      "C": "shocktroops",
+      "D": "hockjocks.",
+      "a": "shocktherapy",
+      "b": "shockwaves",
+      "c": "shocktroops",
+      "d": "hockjocks."
+    },
+    "optionA": "shocktherapy",
+    "optionB": "shockwaves",
+    "optionC": "shocktroops",
+    "optionD": "hockjocks.",
+    "answer": "B",
+    "correctOption": "B",
+    "correct_option": "B",
+    "explanation": "Compressed air forms a *shockwave* or blast wave.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "49e9d5c9e08a38b5b3aed1b56fd835e1464d49aea678ddf9a2c6eeac7ee8e375",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_18",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 19",
+    "options": {
+      "A": "atmosphere",
+      "B": "space",
+      "C": "height",
+      "D": "form.",
+      "a": "atmosphere",
+      "b": "space",
+      "c": "height",
+      "d": "form."
+    },
+    "optionA": "atmosphere",
+    "optionB": "space",
+    "optionC": "height",
+    "optionD": "form.",
+    "answer": "A",
+    "correctOption": "A",
+    "correct_option": "A",
+    "explanation": "The blast lifts the *atmosphere* around the detonation site.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "1100fa335ec52affeca4b9e75392c2ee04312112239f98aac23c2650ea086d1e",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_19",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "Question 20",
+    "options": {
+      "A": "lake",
+      "B": "ocean",
+      "C": "river",
+      "D": "stream.",
+      "a": "lake",
+      "b": "ocean",
+      "c": "river",
+      "d": "stream."
+    },
+    "optionA": "lake",
+    "optionB": "ocean",
+    "optionC": "river",
+    "optionD": "stream.",
+    "answer": "B",
+    "correctOption": "B",
+    "correct_option": "B",
+    "explanation": "Atmospheric gravity waves resemble ordinary *ocean* waves.",
+    "instruction": "",
+    "passage": "Whatever may be its wider implications, the explosion of a hydrogen bomb is, for the meteorologist, simply another atmospheric disturbance. It should therefore be classed with certain rare natural [11] such as volcanic [12]. But there are certain features of a man-made disturbance that require special examination. As with all events on this [13], it is impossible to describe what happens in detail. However, we can be reasonably sure of the main effects, and the most impressive of these arises from [14]. The immediate result of the [15] is that the air surrounding the bomb is raised very rapidly to an enormously high [16]. The hot gases expand violently as great [17], compressing the air around them into what is called [18] or blast wave that is responsible for much of the terrible destructive power of the weapon. Another kind of wave arises because of the weight of the air. The force of the explosion lifts the [19] around the bomb. The gravity waves can also resemble the ordinary [20] waves. Waves of this type are normally felt by human beings and they have their effect on the weather.",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "7b29d9183f506bdfb601e5030ec11d1decd5c330e9afb9d37147662fe27b2e9a",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
+    "id": "english_2013_1798021253446_84",
+    "year": 2013,
+    "subject": "Use of English",
+    "topic": "General Practice",
+    "type": "UTME",
+    "question": "In *Wounds to Wings*, what usually deepens conflict between proud characters?",
+    "options": {
+      "A": "Clear, patient dialogue",
+      "B": "Refusal to admit fault or listen with empathy",
+      "C": "Shared community service",
+      "D": "Taking time for quiet reflection.",
+      "a": "Clear, patient dialogue",
+      "b": "Refusal to admit fault or listen with empathy",
+      "c": "Shared community service",
+      "d": "Taking time for quiet reflection."
+    },
+    "optionA": "Clear, patient dialogue",
+    "optionB": "Refusal to admit fault or listen with empathy",
+    "optionC": "Shared community service",
+    "optionD": "Taking time for quiet reflection.",
+    "answer": "B",
+    "correctOption": "B",
+    "correct_option": "B",
+    "explanation": "Defensiveness and silence prolong hurt and block reconciliation.",
+    "instruction": "",
+    "passage": "",
+    "diagram_url": "",
+    "diagramUrl": "",
+    "image": "",
+    "requires_diagram": 0,
+    "content_hash": "6ab2321583d59bb4f0c3a63c09ff636d5d8c83ada9fee1e380d0e7a89386c2d5",
+    "created_at": "2026-12-23T10:20:53.446Z"
+  },
+  {
     "id": "english_2014_1798019583116_1",
     "year": 2014,
     "subject": "Use of English",
@@ -681,7 +1327,7 @@
   },
   {
     "id": "english_2013_1798000869127_20",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -711,11 +1357,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "7c3af115cc5f565e9ff64b5a1d9ba45c2795fec1bdb1f0b245b391ca17f1619d",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869127_22",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -745,11 +1391,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "03ac8f9879f5d995523b4de185d3cf7f7809c5a2329841beb8045e367fbbb485",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869127_23",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -779,11 +1425,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "75b498a181f6c141db94944657f3a20d7869c798aa9e098edc4f0df1377343b6",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_26",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -813,11 +1459,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "81e94a7b2126a01a635f3ce81f851a0cb06ea9a0c6c32bb165f577dcacb1fd12",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_27",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -847,11 +1493,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "3092035c70c33df5c31b35f8f42fac6b1b683b0a625c128fb5eaacb5041b65f6",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_28",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -881,11 +1527,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "f5e23198ccace35988f0478cb363a10f511698b0b81dd6740f8bc9d4cfc46304",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_29",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -915,11 +1561,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "66e0c262767b9d9328dee22d53d8b3b65fa02f53d10cfffdf0f3b6108d6bb2fd",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_30",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -949,11 +1595,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "c9875d5c7da8ca438b09685fdc435e097f02857087c626e740d146c8dc81852d",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_32",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -983,11 +1629,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "ddb086c525208958735e28554b4030edd3f6422b5955dbe4f42e6f7a9bcadea5",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_33",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1017,11 +1663,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "ade1df88a1d093fd80009296598524e3d23e9a4e64f9061af5e0607841dfa872",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_34",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1051,11 +1697,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "56f0c04585144c29cc5a1106b8f602feedf97f7b803d75ccbbaba2dcff577e0f",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_35",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1085,11 +1731,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "588fb2ca4340c99c915f7174fcd6bbc119f6bdde9a1775c49328a42b95e9c6eb",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_37",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1119,11 +1765,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "bcd950df5da3380e3dbc6bded289e68af5055b9db324d5fea8ad9f97cfdfffa3",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_38",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1153,11 +1799,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "060dd5bb81a7e7afda4d2e22c4ecc7a4fa79496bc9e7402f641cc2f6b4bdeb9d",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_39",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1187,11 +1833,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "4e5a110e8b6a3faa71cdc9216b04b43dd5384da2c1c6cacde0397e82810ebae8",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_40",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1221,11 +1867,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "e7fde0197b3e2cf738f133f7f2ee6a403c772186a6c57df95d8ed13e6bb6d22c",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_43",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1255,11 +1901,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "9d28c66a6408009f0ba6cc0a5cbe8eb7b104d8f32a0998c632645010e290d6df",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_45",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1289,11 +1935,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "2edf4a7c6ea80863cf586db58c81e3fd9ae7dde90277cc25e0452b35b2daf02e",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_46",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1323,11 +1969,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "7f5583f2154fc3af4985f4d80aaa2e5e16720396d50a06668a665a4e63bee7d5",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_47",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1357,11 +2003,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "22400aa9388fb53daf5691f5361b7069b1848ca796481aaf036b512599ad09c2",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_48",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1391,11 +2037,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "563d6fe150d5080a1d8ce5506f740f7bb64fdadfed34a326e43ffd118696e7f7",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_50",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1425,11 +2071,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "10685868c4c7bdb6c5e6cff29c779f88cf055d57c71b2f4b1b29a0c65429e381",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_52",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1459,11 +2105,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "ea74eae1238f6fbd9c0795ecfed34476878c206e5bc7dda03de8cd018b702e55",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_53",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1493,11 +2139,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "de419e20ccb18236cf4834dbf9f2a6cca84cc40383d9a159f65972b5e00c1c21",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_54",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1527,11 +2173,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "a3434cf82d9fcfd268f2150f84b502821c6415666585eb6604c98b1d3cb4a884",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_55",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1561,11 +2207,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "5d62bb705672fcdd6dba0245c6b46f74b405ef0f99f87d3a6e03e6ba252582d2",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_56",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1595,11 +2241,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "0897bfe1b326ac560a496e9874154985ffc4946e01e4b7b1faa79b5a6577e486",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_57",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1629,11 +2275,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "06e0574d767baa454caacd1dcafc854c6c4d2a6340f4e07fd48f5820a3a7fd6a",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_58",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1663,11 +2309,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "724dc9975475791cf480dcce0714376f9c023512d76c61e2b3430880abcc906a",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_59",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1697,11 +2343,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "c16cc38d0fd78c484beaa97fd887c8f802787a4e8061255e97b86eae5b6f7051",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_62",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1731,11 +2377,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "06270409372a4064cfb697d62713d8a27ed9bea3a27e4dfbba1e205ae75de8ac",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_65",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1765,11 +2411,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "85e751ecac0647b76768a692413d89a24806ad589c2a06ab54e70b180eeff694",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_68",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1799,11 +2445,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "8eba69b635390a080c2b8ed1899e449c4af93ac9bf6c0806aef7848a7ab4e627",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_69",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1833,11 +2479,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "45071ba6ba78082da1d0e512127411fb5ce32f637f045f9405f054129d37a93d",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_70",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1867,11 +2513,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "d02d791f659376ac0f822dba1bcddbc5f1eb42dc0b6c868e2d24611511bf23a4",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_71",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1901,11 +2547,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "cc30a454be9e3b80ad55ca939de89ef4d3367e5bdacd44966dfd53dc47ba8e83",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_72",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1935,11 +2581,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "6c04b16aa2d240ee8fc1c6d14e143fc478cfed570ae954f4331d0707f5b737f0",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_73",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -1969,11 +2615,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "26c60cf9a0a72c3bc3815f174d4e2854a609ea011f768a1bcba9dc08fb4d3609",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_74",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2003,11 +2649,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "9b968356f398e9672a184a25da557b6fc37be3bb0a90c4224adeb82cad63604d",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_75",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2037,11 +2683,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "411304f7f42b5ef60a9328a01cbdf80582cada9305ee801f5bc8f44ba25791f2",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_76",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2071,11 +2717,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "7f5e7a3b5e28f8073e6db67313610f3ad4c2e1ac68ebb50e1e4b85f23a30c32e",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_77",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2105,11 +2751,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "44212db31de264858ea2eb05ff8e7ff258fa51e920ed7c297bd02fde48936d99",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_78",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2139,11 +2785,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "ca18617c8ac760855f3cf1cf6ffe6dac4107f4b7a722da37b307f8d975e6e5d7",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_79",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2173,11 +2819,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "55c76b4fd9a9087f0eced9f063c64490313fd16d3eb2fe9a27fe9ce529fbde47",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_81",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2207,11 +2853,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "fd76c9fa872431a27c088c66e352a8fc2712309f5c346897d1e80aba1cf84bc6",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869128_82",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2241,11 +2887,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "b19db33723a85bbb1ad274fffedf0eb77cb65514a811b0c09ec736033407077b",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2013_1798000869129_85",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -2275,7 +2921,7 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "d8a67a968da70c4446c7b23365243e6e494096f58e98c30ce09412fe20ea5ca7",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2012_1798000621857_2",
@@ -33457,7 +34103,7 @@
   },
   {
     "id": "english_2000_1797806366050_101",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "A1. Comprehension Passages (Description, Narration, Exposition, Argumentation)",
     "type": "UTME",
@@ -33487,11 +34133,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "2ef29b210dc8815dc93547724a58b559ff8ffa604130f0013c9828200caf4fb3",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2000_1797806366051_102",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -33521,11 +34167,11 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "dcd19999cd4ae5b77abc2102ad62b79d7c50cb386d5d271b8d0397aa2b842ccf",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_2000_1797806366051_103",
-    "year": 2014,
+    "year": 2013,
     "subject": "Use of English",
     "topic": "General Practice",
     "type": "UTME",
@@ -33555,7 +34201,7 @@
     "image": "",
     "requires_diagram": 0,
     "content_hash": "d1079441920b8b479c04b441740a4a68a536bfba2832272824d20098e0cd9f67",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": "english_1999_1797805289732_1",
@@ -73050,7 +73696,7 @@
     "id": 259,
     "alocId": "b544a675-85ab-43dd-b1c4-0c11b1ba44ce",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73079,13 +73725,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "ae54ce2af90df46143dc386117e02bc883aa69373abe9e780fd6a41a553ecda3",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 277,
     "alocId": "e6ad58fd-2988-46e7-bba6-bab7f3e049bd",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73114,13 +73760,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "3ffa195143c21147bd225dc0374e89142894a44fcd799f12753048f0eef8c0e0",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 346,
     "alocId": "e9ec35a6-ea2c-4831-ab04-ca7f0bdb1413",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73149,13 +73795,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "087270255a3bfd7ce640189f9308348a07deaf69effaa50dc3176dd481ad1d51",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 394,
     "alocId": "4a954437-8b74-48e3-93f6-6531a9d40e99",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73184,13 +73830,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "f8cb39e2e0c5a96704e4acf907dd7c1c273d77188b1a2e2ec6f8a7c2da155fa8",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 418,
     "alocId": "6e76d7fa-6771-4b6f-9afc-2de387333c03",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73219,13 +73865,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "3e28560a37290d3b45fad5d36f6d98c62c76652a77e8101d69d8e5c885b080d0",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 423,
     "alocId": "8834136f-5340-41ab-b307-1998586aac31",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73254,13 +73900,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "680edac588670a424c8b7befe64b2871519b27c368683654c958c9db0cf9ab6e",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 435,
     "alocId": "600a8fa6-a9f0-4ff7-a823-f46dd5e592c2",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73289,13 +73935,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "1c5a970d26b0748db5cdce424a1d64a76c1745f70d8f52f01995e4107a29ccde",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 680,
     "alocId": "a9f0d932-bc15-4669-9bd0-e6098b578600",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73324,13 +73970,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "532a106dcf90c96fa9a19740959c3c23de814cd925d30970ee373f357b1a0b64",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 688,
     "alocId": "9d215b35-f13d-4b73-a088-e9b95f14f1b2",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73359,13 +74005,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "74f2a4f414be5501f20f2bf1dfe4b7212f11513e93fd6ae372c0eb7bbad3b9bb",
-    "created_at": "2026-12-23T09:53:03.116Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 726,
     "alocId": "c12f94af-ac21-4719-be6c-d421b52319c2",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73394,13 +74040,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "67a2ab57faa70bc04586967d219820409a62f6b87619ab749e134c8f6ea89f02",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 734,
     "alocId": "34ab5c03-86e2-46da-abe8-104776381814",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73429,13 +74075,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "ba35224394cd87b252a7a960d13ef7804147989a08bce3a03ab832a1bf0d32d4",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 756,
     "alocId": "3e455dec-e6b4-4268-9fd3-b7ccf51f44e6",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73464,13 +74110,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "6d3097696a9661885a8849a4580289fdd8ee47fcf994cb1e0c1a0aa0cfdaf958",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 760,
     "alocId": "3768d140-b39d-46a5-b788-b25500a1d23b",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73499,13 +74145,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "a28a9fb053a1d4859fa01ea588c1ab85cb8834ff44fe0b76481d2422ac2246cd",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 764,
     "alocId": "2157856c-0ed4-44d0-a0b2-83e60b1f5793",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73534,13 +74180,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "75b3763ea51564bc697a820a8d58bbe0a3eb8fe642188ba7cb114ef3ce0c814a",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 823,
     "alocId": "2eaf5df0-9b77-485a-a1c6-d7be3533f5f0",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73569,13 +74215,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "6c39b1dec6e6af29039cb52dda0cb7e0b6d12a214364c6e6f7e85c0bd5b00186",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 827,
     "alocId": "bf01b3b5-8fbb-4c4f-8643-c95ca840059d",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73604,13 +74250,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "4002019c0860eb317fd34845d4d301635eba7a13ccce93d85515b71f86a3b71e",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 900,
     "alocId": "1895c879-f47c-4a56-a11b-0061a0e4b358",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73639,13 +74285,13 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "43198b92206b77917a4dec272d88aa9cb6efde0ad4b619ad9b453f71b962945f",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 989,
     "alocId": "e5508712-25b7-4c85-909d-7c83774721bb",
     "subject": "Use of English",
-    "year": 2014,
+    "year": 2013,
     "topic": "General Practice",
     "instruction": "",
     "image": "",
@@ -73674,7 +74320,7 @@
     "diagramUrl": "",
     "requires_diagram": 0,
     "content_hash": "e7b425a66dd728e2325354b787b4f2f23b9d3c6f26200fde9012b244ab4d5960",
-    "created_at": "2026-12-23T09:53:03.117Z"
+    "created_at": "2026-12-23T10:20:53.446Z"
   },
   {
     "id": 33,
