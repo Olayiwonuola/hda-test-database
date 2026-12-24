@@ -35620,24 +35620,5 @@
     },
     "correctOption": "D",
     "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 6511,
-    "alocId": "dd1aa543-b7b7-4bce-89f2-eee645c5d52b",
-    "subject": "government",
-    "year": 2000,
-    "category": "Past Question",
-    "topic": "government",
-    "instruction": "",
-    "image": "",
-    "question": "The Nigerian federal legislature is called the",
-    "options": {
-      "a": "Senate",
-      "b": "Congress",
-      "c": "National Assembly",
-      "d": "House of Representatives"
-    },
-    "correctOption": "C",
-    "explanation": "No detailed explanation provided."
   }
 ]
