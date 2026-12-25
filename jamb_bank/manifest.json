@@ -1,19 +1,19 @@
 {
-  "version": 1798228674612,
-  "updatedAt": "2026-12-25T19:57:54.612Z",
+  "version": 1798230646676,
+  "updatedAt": "2026-12-25T20:30:46.676Z",
   "subjects": {
     "biology": "ef69a20dd0b40b6b:2304",
     "english": "71478e9e64f9a1e2:3406",
     "physics": "20ad6baabc84859c:1112",
     "wounds_to_wings": "cb4747dacd79b35b:168",
-    "chemistry": "4978e29347f1bf9f:1100",
+    "chemistry": "89b2c770865b7067:1150",
     "government": "79bc8687a3fbfa4f:1834"
   },
   "syllabus": {},
   "subjectVersions": {
     "english": "1798133968611",
     "government": "1798163363644",
-    "chemistry": "1798228674612"
+    "chemistry": "1798230646676"
   },
   "syllabusVersions": {}
 }
