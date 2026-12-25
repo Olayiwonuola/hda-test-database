@@ -40509,24 +40509,5 @@
     },
     "correctOption": "A",
     "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 6516,
-    "alocId": "9af820a1-6fc9-4b3c-865d-c1adf3ef57b7",
-    "subject": "government",
-    "year": 2006,
-    "category": "Past Question",
-    "topic": "african-politics",
-    "instruction": "",
-    "image": "",
-    "question": "Which of the following best describes French colonial policy in Africa?",
-    "options": {
-      "a": "policy of association",
-      "b": "policy of Casus Belli",
-      "c": "policy hostility",
-      "d": "policy of assimilation"
-    },
-    "correctOption": "D",
-    "explanation": "No detailed explanation provided."
   }
 ]
