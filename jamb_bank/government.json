@@ -45892,24 +45892,5 @@
     },
     "correctOption": "C",
     "explanation": "No detailed explanation provided."
-  },
-  {
-    "id": 6526,
-    "alocId": "082657cc-9fbd-40b4-a501-c36c803a6293",
-    "subject": "government",
-    "year": 2011,
-    "category": "Past Question",
-    "topic": "government",
-    "instruction": "",
-    "image": "",
-    "question": "The fundamental assumption on which the idea of the rule of law is based is:",
-    "options": {
-      "a": "supremacy of the constitution",
-      "b": "rationality of human beings",
-      "c": "equality of human beings",
-      "d": "love for social justice."
-    },
-    "correctOption": "A",
-    "explanation": "No detailed explanation provided."
   }
 ]
