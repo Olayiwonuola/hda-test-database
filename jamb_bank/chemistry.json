@@ -1025,7 +1025,7 @@
     "subject": "Chemistry",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "[Needs diagram] In the experiment above, Z can be",
+    "question": "In the experiment above, Z can be",
     "options": {
       "A": "a solution of sodium dioxonitrate(III) and ammonium chloride",
       "B": "a solution of lead trioxonitrate(V)",
@@ -1046,10 +1046,10 @@
     "explanation": "In the standard laboratory preparation of nitrogen gas, warming a mixture of $\\ce{NaNO2}$ and $\\ce{NH4Cl}$ yields nitrogen gas ($\\ce{N2}$):\n\n$$\\ce{NaNO2 + NH4Cl -> NaCl + 2H2O + N2 ^}$$",
     "instruction": "",
     "passage": "",
-    "diagram_url": "",
+    "diagram_url": "https://raw.githubusercontent.com/Olayiwonuola/hda-test-database/main/jamb_bank/assets/chemistry/chemistry_qchemistry_1992_1798230616575_31_1798252962706.png",
     "diagramUrl": "",
-    "image": "",
-    "requires_diagram": 0,
+    "image": "https://raw.githubusercontent.com/Olayiwonuola/hda-test-database/main/jamb_bank/assets/chemistry/chemistry_qchemistry_1992_1798230616575_31_1798252962706.png",
+    "requires_diagram": false,
     "content_hash": "0a87cf05293c9e5eccb8ac5918df986bec44208edd40fd3856b60a51dbb5529a",
     "created_at": "2026-12-25T20:30:16.575Z"
   },
@@ -1399,7 +1399,7 @@
     "subject": "Chemistry",
     "topic": "General Practice",
     "type": "UTME",
-    "question": "[Needs diagram] $\\ce{CH3-C(CH3)=CH-CH2-CH(CH3)-CH2CH3}$. The IUPAC name for the hydrocarbon above is",
+    "question": "$\\ce{CH3-C(CH3)=CH-CH2-CH(CH3)-CH2CH3}$. The IUPAC name for the hydrocarbon is",
     "options": {
       "A": "2-ethyl-5-methylhex-2-ene",
       "B": "2,5-dimethylhex-2-ene",
