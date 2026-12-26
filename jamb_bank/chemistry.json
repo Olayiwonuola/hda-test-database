@@ -1569,7 +1569,7 @@
     "subject": "Chemistry",
     "topic": "9. Acids, Bases, Salts, pH, Titrations, and Salt Hydrolysis",
     "type": "UTME",
-    "question": "[Needs diagram] The function of the copper(II) tetraoxosulphate(VI) in dilute H₂SO₄ in the figure above is to",
+    "question": "The function of the copper(II) tetraoxosulphate(VI) in dilute H₂SO₄ in the figure above is to",
     "options": {
       "A": "dry the gas",
       "B": "absorb phosphine impurity",
@@ -1590,10 +1590,10 @@
     "explanation": "During the preparation of ethyne (C₂H₂) from calcium carbide and water, acidified CuSO₄ solution removes phosphine (PH₃) and hydrogen sulphide (H₂S) impurities.",
     "instruction": "",
     "passage": "",
-    "diagram_url": "",
+    "diagram_url": "https://raw.githubusercontent.com/Olayiwonuola/hda-test-database/main/jamb_bank/assets/chemistry/chemistry_qchemistry_1993_1798253813845_47_1798255493109.png",
     "diagramUrl": "",
-    "image": "",
-    "requires_diagram": 1,
+    "image": "https://raw.githubusercontent.com/Olayiwonuola/hda-test-database/main/jamb_bank/assets/chemistry/chemistry_qchemistry_1993_1798253813845_47_1798255493109.png",
+    "requires_diagram": false,
     "content_hash": "9e4fd20e630512779be2c3bd5cff227e4d8aebd773457bdfec909815dca2d783",
     "created_at": "2026-12-26T02:56:53.845Z"
   },
