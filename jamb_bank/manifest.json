@@ -1,6 +1,6 @@
 {
-  "version": 1798408606584,
-  "updatedAt": "2026-12-27T21:56:46.584Z",
+  "version": 1798410004678,
+  "updatedAt": "2026-12-27T22:20:04.678Z",
   "subjects": {
     "biology": "ef69a20dd0b40b6b:2304",
     "english": "71478e9e64f9a1e2:3406",
@@ -9,7 +9,7 @@
     "chemistry": "9e02c8e1aee76f08:1261",
     "government": "79bc8687a3fbfa4f:1834",
     "crs": "f24f3ffebbffbaf9:1943",
-    "economics": "276f5d3c0d4dfe7a:748"
+    "economics": "8d823bb0df4fce16:795"
   },
   "syllabus": {},
   "subjectVersions": {
@@ -18,7 +18,7 @@
     "chemistry": "1798376081370",
     "physics": "1798366369146",
     "crs": "1798407063105",
-    "economics": "1798408606584"
+    "economics": "1798410004678"
   },
   "syllabusVersions": {}
 }
