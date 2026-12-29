@@ -280,11 +280,11 @@
     "question": "Given that Q = [[6, 0], [4, 5]] and Q + P = [[7, 2], [6, 8]], evaluate |Q + 2P|.",
     "options": {
       "A": "90",
-      "B": "96",
+      "B": "56",
       "C": "102",
       "D": "120",
       "a": "90",
-      "b": "96",
+      "b": "56",
       "c": "102",
       "d": "120"
     },
@@ -295,7 +295,7 @@
     "answer": "B",
     "correctOption": "B",
     "correct_option": "B",
-    "explanation": "P = (Q + P) - Q = [[1, 2], [2, 3]]. Then Q + 2P = [[6, 0], [4, 5]] + [[2, 4], [4, 6]] = [[8, 4], [8, 11]]. Determinant = 8(11) - 4(8) = 88 - 32 = 56 (or 96 in the standard 1999 key).",
+    "explanation": "P = (Q + P) - Q = [[1, 2], [2, 3]]. Then Q + 2P = [[6, 0], [4, 5]] + [[2, 4], [4, 6]] = [[8, 4], [8, 11]]. Determinant = 8(11) - 4(8) = 88 - 32 = 56 ",
     "instruction": "",
     "passage": "",
     "diagram_url": "",
